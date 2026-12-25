@@ -1,0 +1,4 @@
+body { margin: 0; background: #fbe3d0; color: #1b2430; font-family: sans-serif; line-height: 1.8; }
+main { max-width: 640px; margin: 0 auto; padding: 48px 24px; }
+img { width: 100%; height: auto; border-radius: 12px; }
+a { color: #2b4fbf; }
